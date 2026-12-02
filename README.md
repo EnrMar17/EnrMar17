@@ -1,39 +1,29 @@
-# Enrique Martínez
+<div align="center">
 
-> `~/enrique $ whoami`
-> Estudiante de ingeniería enfocado en desarrollo web, sobre todo en el frontend: interfaces, paneles de administración y manejo de datos.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"><img alt="Enrique Martínez, frontend y full stack" src="assets/banner-dark.svg" width="100%"></picture>
 
----
+<h3>Proyectos destacados</h3>
 
-## Proyectos
+<a href="https://github.com/TonyMed12/Adopciones-CAAM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-caam-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-caam-light.svg"><img alt="Adopciones CAAM, full stack, 60 commits" src="assets/project-caam-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/TonyMed12/ProjeXus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-projexus-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-projexus-light.svg"><img alt="ProjeXus, frontend, 42 commits" src="assets/project-projexus-dark.svg" width="49%"></picture></a>
+<br>
+<a href="https://github.com/EnrMar17/Kuni"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-kuni-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-kuni-light.svg"><img alt="Kuni, app clínica, 13 commits" src="assets/project-kuni-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/EnrMar17/Hackapony"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hackapony-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-hackapony-light.svg"><img alt="RutaSegura ITM, geolocalización, 9 commits" src="assets/project-hackapony-dark.svg" width="49%"></picture></a>
 
-Trabajo en equipo: en cada uno indico qué parte hice yo.
+</div>
 
-| Proyecto | Qué es | Mi rol |
-|---|---|---|
-| [Adopciones-CAAM](https://github.com/TonyMed12/Adopciones-CAAM) | Gestión de adopciones del Centro de Atención Animal de Morelia | **Full stack.** Vistas de administrador y usuario: usuarios, documentos, citas veterinarias, seguimiento y adopciones. Paginación, skeletons, logs y diseño responsive, además de la capa de datos con TanStack Query. |
-| [ProjeXus](https://github.com/TonyMed12/ProjeXus) | Plataforma de convocatorias con evaluación por jueces y reconocimientos en PDF con QR | **Frontend.** Diseño de login, registro y landing. Dashboards y vistas de admin, participante y juez. CRUD de instituciones, convocatorias y modal de evaluación. |
-| [Kuni](https://github.com/EnrMar17/Kuni) | Proyecto del Innovation Fest 2026 | **App clínica.** Dashboard clínico, flujo de acceso, formularios, estadísticas, censo y acciones clínicas. |
-| [Hackapony](https://github.com/EnrMar17/Hackapony) | RutaSegura ITM, movilidad urbana con mapas | **Geolocalización.** Trazado de rutas con paradas, ciclo de vida de reportes, panel de admin y simulador. |
-| [IA](https://github.com/EnrMar17/IA) | Prácticas de Inteligencia Artificial | Autor. |
+<div align="center">
 
-## Tecnologías
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/overview-light.svg"><img alt="Tecnologías que uso" src="assets/overview-dark.svg" width="100%"></picture>
 
-Sacadas de lo que uso en mis repos:
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg"><img alt="Actividad en GitHub" src="assets/activity-dark.svg" width="100%"></picture>
 
-- **Lenguajes:** TypeScript · JavaScript · Python · Java
-- **Frontend:** Next.js · React · Tailwind CSS · TanStack Query · React Hook Form · Zod · Framer Motion · Recharts
-- **Backend y datos:** Supabase · PostgreSQL · Spring Boot (en equipo)
-- **Mapas:** MapLibre / Mapbox · Turf.js
-- **Calidad:** Vitest · Playwright · Storybook · ESLint
-- **Flujo:** Git · GitHub
+<br>
 
-## Contacto
-
-- 💼 LinkedIn: [enrique-martinez](https://www.linkedin.com/in/enrique-martinez-100895171)
-- ✉️ Correo: [enrimar0217@gmail.com](mailto:enrimar0217@gmail.com)
-- 🌐 Portafolio: [portfolio-ruby-three-49.vercel.app](https://portfolio-ruby-three-49.vercel.app)
-
----
+<a href="https://portfolio-ruby-three-49.vercel.app"><img alt="Portafolio" src="https://img.shields.io/badge/PORTAFOLIO-1c1530?style=for-the-badge&logo=vercel&logoColor=c4b5fd"></a>
+<a href="https://www.linkedin.com/in/enrique-martinez-100895171"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-1c1530?style=for-the-badge&logo=linkedin&logoColor=a78bfa"></a>
+<a href="mailto:enrimar0217@gmail.com"><img alt="Correo" src="https://img.shields.io/badge/CORREO-1c1530?style=for-the-badge&logo=gmail&logoColor=d8b4fe"></a>
 
 <sub>Última actualización: diciembre 2026</sub>
+
+</div>
