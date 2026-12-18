@@ -67,11 +67,16 @@ for d, c, _ in days:
         mt[(d.year, d.month)] += c
 
 # --- lenguajes (repos propios + proyectos de equipo) ---
+# Los notebooks pesan mucho en bytes (salidas e imágenes embebidas) y distorsionan el reparto.
+EXCLUDED_LANGS = {"Jupyter Notebook"}
 tot = {}
-for r in ["TonyMed12/Adopciones-CAAM", "TonyMed12/ProjeXus", f"{USER}/Kuni", f"{USER}/Hackapony", f"{USER}/Portfolio",
-          f"{USER}/IA", f"{USER}/Formulario", f"{USER}/compiladoru2", f"{USER}/TopicosWeb_movil"]:
+for r in ["TonyMed12/Adopciones-CAAM", "TonyMed12/ProjeXus", "TonyMed12/gestor-cfdi", f"{USER}/Kuni",
+          f"{USER}/Hackapony", f"{USER}/Portfolio", f"{USER}/IA", f"{USER}/Formulario", f"{USER}/compiladoru2",
+          f"{USER}/TopicosWeb_movil"]:
     try:
         for k, v in api(f"/repos/{r}/languages").items():
+            if k in EXCLUDED_LANGS:
+                continue
             tot[k] = tot.get(k, 0) + v
     except Exception:
         pass

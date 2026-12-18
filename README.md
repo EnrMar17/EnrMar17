@@ -9,13 +9,13 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/section-projects-light.svg"><img alt="Proyectos destacados" src="assets/section-projects-dark.svg" width="60%"></picture>
 
-<a href="https://github.com/TonyMed12/Adopciones-CAAM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-caam-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-caam-light.svg"><img alt="Adopciones CAAM, full stack, 60 commits" src="assets/project-caam-dark.svg" width="49%"></picture></a>
-<a href="https://github.com/TonyMed12/ProjeXus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-projexus-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-projexus-light.svg"><img alt="ProjeXus, frontend, 42 commits" src="assets/project-projexus-dark.svg" width="49%"></picture></a>
-<br>
-<a href="https://github.com/EnrMar17/Kuni"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-kuni-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-kuni-light.svg"><img alt="Kuni, app clínica, 13 commits" src="assets/project-kuni-dark.svg" width="49%"></picture></a>
-<a href="https://github.com/EnrMar17/Hackapony"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hackapony-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-hackapony-light.svg"><img alt="RutaSegura ITM, geolocalización, 9 commits" src="assets/project-hackapony-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/EnrMar17/Hackapony"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hackapony-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-hackapony-light.svg"><img alt="RutaSegura ITM, 1.er lugar en Hackapony ITM 2026, geolocalización, 9 commits" src="assets/project-hackapony-dark.svg" width="98.5%"></picture></a>
 <br>
 <a href="https://github.com/TonyMed12/gestor-cfdi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-gestor-cfdi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-gestor-cfdi-light.svg"><img alt="Gestor CFDI, clasificación y reglas, 45 commits" src="assets/project-gestor-cfdi-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/EnrMar17/Kuni"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-kuni-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-kuni-light.svg"><img alt="Kuni, app clínica, 13 commits" src="assets/project-kuni-dark.svg" width="49%"></picture></a>
+<br>
+<a href="https://github.com/TonyMed12/Adopciones-CAAM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-caam-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-caam-light.svg"><img alt="Adopciones CAAM, full stack, 60 commits" src="assets/project-caam-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/TonyMed12/ProjeXus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-projexus-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-projexus-light.svg"><img alt="ProjeXus, frontend, 42 commits" src="assets/project-projexus-dark.svg" width="49%"></picture></a>
 
 </div>
 
