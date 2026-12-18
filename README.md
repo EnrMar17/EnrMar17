@@ -22,24 +22,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-courses-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/section-courses-light.svg"><img alt="Prácticas de curso" src="assets/section-courses-dark.svg" width="60%"></picture>
 
-<table>
-<tr>
-<td valign="top" width="50%">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/courses-panel-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/courses-panel-light.svg"><img alt="Inteligencia Artificial y Tópicos Web y móvil" src="assets/courses-panel-dark.svg" width="100%"></picture>
 
-**[Inteligencia Artificial](https://github.com/EnrMar17/IA)**
-
-Fundamentos de redes neuronales (perceptrón, MLP, CNN y RNN) y búsqueda con A*, con experimentos y exámenes prácticos. En los proyectos finales entrené dos CNN que corren en tiempo real, una para reconocer caras y otra para detectar catástrofes en video, afiné Stable Diffusion con LoRA en Google Colab y armé un juego de esquivar con pygame.
-
-</td>
-<td valign="top" width="50%">
-
-**[Tópicos Web y móvil](https://github.com/EnrMar17/TopicosWeb_movil)**
-
-Desarrollo de aplicaciones completas con Flutter para web y Android y servicios en Django y Flask. Hice un recomendador de talla de uniforme con tres modelos comparados y un asistente de chat con clasificador de intenciones. En el proyecto de equipo, una veterinaria, los servicios corren en contenedores Docker detrás de un gateway nginx con PostgreSQL, y los proyectos tienen pruebas automáticas con GitHub Actions.
-
-</td>
-</tr>
-</table>
+<sub><a href="https://github.com/EnrMar17/IA">Ver repositorio de IA</a> · <a href="https://github.com/EnrMar17/TopicosWeb_movil">Ver repositorio de Tópicos</a></sub>
 
 </div>
 
