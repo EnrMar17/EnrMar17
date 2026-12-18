@@ -2,7 +2,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"><img alt="Enrique Martínez, frontend y full stack" src="assets/banner-dark.svg" width="100%"></picture>
 
-<a href="https://portfolio-ruby-three-49.vercel.app"><img alt="Portafolio" src="https://img.shields.io/badge/PORTAFOLIO-1c1530?style=for-the-badge&logo=vercel&logoColor=c4b5fd"></a>
+<a href="https://enrmar.vercel.app"><img alt="Portafolio" src="https://img.shields.io/badge/PORTAFOLIO-1c1530?style=for-the-badge&logo=vercel&logoColor=c4b5fd"></a>
 <a href="https://www.linkedin.com/in/enrique-martinez-100895171"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-1c1530?style=for-the-badge&logo=linkedin&logoColor=a78bfa"></a>
 <a href="mailto:enrimar0217@gmail.com"><img alt="Correo" src="https://img.shields.io/badge/CORREO-1c1530?style=for-the-badge&logo=gmail&logoColor=d8b4fe"></a>
 <a href="assets/cv-enrique-martinez.pdf"><img alt="Currículum (PDF)" src="https://img.shields.io/badge/CV-1c1530?style=for-the-badge&logo=googledocs&logoColor=c4b5fd"></a>
