@@ -52,7 +52,7 @@ issues = api(f"/search/issues?q=author:{USER}+type:issue&per_page=1")["total_cou
 repos = api(f"/users/{USER}")["public_repos"]
 
 # --- meses (ultimos 12) ---
-MES = ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep", "Oct", "Nov", "Dic"]
+MES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 months = []
 y, m = today.year, today.month
 for _ in range(12):
@@ -83,7 +83,7 @@ for r in ["TonyMed12/Adopciones-CAAM", "TonyMed12/ProjeXus", "TonyMed12/gestor-c
 top = sorted(tot.items(), key=lambda x: -x[1])
 S = sum(tot.values())
 langs = [(k, 100 * v / S) for k, v in top[:5]]
-langs.append(("Otros", 100 - sum(p for _, p in langs)))
+langs.append(("Other", 100 - sum(p for _, p in langs)))
 
 T = {
     "light": dict(bg="#f8f5ff", panel="#ffffff", fg="#241a3b", dim="#6b5f86", acc="#7c3aed", line="#ddd1f5",
@@ -101,17 +101,17 @@ e = html.escape
 def render(c):
     W, Hh = 1100, 660
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {Hh}" width="100%" role="img" '
-         f'aria-label="Actividad en GitHub: {total} contribuciones en el último año"><title>Actividad en GitHub</title>',
+         f'aria-label="GitHub activity: {total} contributions in the last year"><title>GitHub activity</title>',
          f'<rect x="1" y="1" width="{W-2}" height="{Hh-2}" rx="20" fill="{c["bg"]}" stroke="{c["line"]}" stroke-width="2"/>']
 
     def panel(x, y, w, h, label):
         o.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="14" fill="{c["panel"]}" stroke="{c["line"]}"/>')
         o.append(f'<text x="{x+22}" y="{y+30}" {M} font-size="12" font-weight="700" letter-spacing="1.6" fill="{c["acc"]}">{label}</text>')
 
-    o.append(f'<text x="40" y="48" {M} font-size="12" font-weight="700" letter-spacing="1.6" fill="{c["acc"]}">ÚLTIMOS 12 MESES</text>')
-    o.append(f'<text x="40" y="100" {F} font-size="48" font-weight="800" fill="{c["fg"]}">{total} contribuciones</text>')
-    o.append(f'<text x="40" y="128" {F} font-size="16" fill="{c["dim"]}">{active} días activos · racha más larga {longest} días · racha actual {cur}</text>')
-    tiles = [(str(commits), "COMMITS"), (str(prs), "PULL REQUESTS"), (str(issues), "ISSUES"), (str(repos), "REPOSITORIOS")]
+    o.append(f'<text x="40" y="48" {M} font-size="12" font-weight="700" letter-spacing="1.6" fill="{c["acc"]}">LAST 12 MONTHS</text>')
+    o.append(f'<text x="40" y="100" {F} font-size="48" font-weight="800" fill="{c["fg"]}">{total} contributions</text>')
+    o.append(f'<text x="40" y="128" {F} font-size="16" fill="{c["dim"]}">{active} active days · longest streak {longest} days · current streak {cur}</text>')
+    tiles = [(str(commits), "COMMITS"), (str(prs), "PULL REQUESTS"), (str(issues), "ISSUES"), (str(repos), "REPOSITORIES")]
     tw = (W - 56 - 48) / 4
     for i, (v, l) in enumerate(tiles):
         x = 28 + i * (tw + 16)
@@ -119,7 +119,7 @@ def render(c):
         o.append(f'<text x="{x+22}" y="199" {F} font-size="36" font-weight="800" fill="{c["acc"]}">{v}</text>')
         o.append(f'<text x="{x+tw-20}" y="196" text-anchor="end" {M} font-size="11" letter-spacing="1.4" fill="{c["dim"]}">{l}</text>')
 
-    panel(28, 240, 650, 210, "ACTIVIDAD MENSUAL")
+    panel(28, 240, 650, 210, "MONTHLY ACTIVITY")
     mx = max(max(mt.values()), 1)
     for i, k in enumerate(months):
         v = mt[k]
@@ -130,7 +130,7 @@ def render(c):
         o.append(f'<text x="{x+16}" y="{392-bh:.1f}" text-anchor="middle" {M} font-size="12" fill="{c["dim"]}">{v}</text>')
         o.append(f'<text x="{x+16}" y="426" text-anchor="middle" {M} font-size="12" fill="{c["dim"]}">{MES[k[1]-1]}</text>')
 
-    panel(694, 240, 378, 210, "LENGUAJES")
+    panel(694, 240, 378, 210, "LANGUAGES")
     cx, cy, r = 780, 357, 52
     circ = 2 * math.pi * r
     off = 0
@@ -141,13 +141,13 @@ def render(c):
                  f'stroke-dasharray="{max(ln-1.5, 0.1):.2f} {circ-ln+1.5:.2f}" stroke-dashoffset="{-off:.2f}" transform="rotate(-90 {cx} {cy})"/>')
         off += ln
     o.append(f'<text x="{cx}" y="{cy+6}" text-anchor="middle" {F} font-size="22" font-weight="800" fill="{c["fg"]}">{len(tot)}</text>')
-    o.append(f'<text x="{cx}" y="{cy+22}" text-anchor="middle" {F} font-size="11" fill="{c["dim"]}">lenguajes</text>')
+    o.append(f'<text x="{cx}" y="{cy+22}" text-anchor="middle" {F} font-size="11" fill="{c["dim"]}">languages</text>')
     for i, ((n, p), col) in enumerate(zip(langs, c["lc"])):
         y = 300 + i * 25
         o.append(f'<circle cx="868" cy="{y-4}" r="5" fill="{col}"/><text x="882" y="{y}" {F} font-size="13" fill="{c["fg"]}">{e(n)}</text>'
                  f'<text x="1052" y="{y}" text-anchor="end" {M} font-size="12" fill="{c["dim"]}">{p:.0f}%</text>')
 
-    panel(28, 466, 1044, 176, "CALENDARIO DE CONTRIBUCIONES")
+    panel(28, 466, 1044, 176, "CONTRIBUTION CALENDAR")
     first = days[0][0]
     step = 18.2
     for d, cnt, lvl in days:

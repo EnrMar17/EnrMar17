@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 204" width="100%" role="img" aria-label="Prácticas de curso: Inteligencia Artificial y Tópicos Web y móvil"><title>Prácticas de curso</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 204" width="100%" role="img" aria-label="Coursework: Artificial Intelligence and Web &amp; Mobile Topics"><title>Coursework</title>
 <rect x="1" y="1" width="898" height="202" rx="18" fill="#f8f5ff" stroke="#ddd1f5" stroke-width="2"/>
-<text x="40" y="50" font-family="ui-monospace, Cascadia Code, Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#7c3aed">INTELIGENCIA ARTIFICIAL</text><rect x="40" y="60" width="28" height="3" rx="1.5" fill="#c4b5fd"/>
-<text x="40" y="96" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#241a3b">Redes neuronales, visión por computadora y</text>
-<text x="40" y="122" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#241a3b">búsqueda, aplicadas en prácticas y en proyectos</text>
-<text x="40" y="148" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#241a3b">finales, entre ellos la generación de imágenes con IA.</text>
-<text x="470" y="50" font-family="ui-monospace, Cascadia Code, Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#7c3aed">TÓPICOS WEB Y MÓVIL</text><rect x="470" y="60" width="28" height="3" rx="1.5" fill="#c4b5fd"/>
-<text x="470" y="96" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#241a3b">Desarrollo de apps web y móviles con servicios en</text>
-<text x="470" y="122" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#241a3b">contenedores y automatización con CI/CD, aplicado en</text>
-<text x="470" y="148" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#241a3b">proyectos individuales y de equipo.</text>
+<text x="40" y="50" font-family="ui-monospace, Cascadia Code, Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#7c3aed">ARTIFICIAL INTELLIGENCE</text><rect x="40" y="60" width="28" height="3" rx="1.5" fill="#c4b5fd"/>
+<text x="40" y="96" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#241a3b">Neural networks, computer vision and search,</text>
+<text x="40" y="122" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#241a3b">applied in lab work and final projects,</text>
+<text x="40" y="148" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#241a3b">including AI image generation.</text>
+<text x="470" y="50" font-family="ui-monospace, Cascadia Code, Consolas, Menlo, monospace" font-size="14" font-weight="700" fill="#7c3aed">WEB &amp; MOBILE TOPICS</text><rect x="470" y="60" width="28" height="3" rx="1.5" fill="#c4b5fd"/>
+<text x="470" y="96" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#241a3b">Web and mobile apps with containerized</text>
+<text x="470" y="122" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#241a3b">services and CI/CD automation, built in</text>
+<text x="470" y="148" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#241a3b">individual and team projects.</text>
 </svg>
