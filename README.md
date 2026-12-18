@@ -13,6 +13,33 @@
 <br>
 <a href="https://github.com/EnrMar17/Kuni"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-kuni-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-kuni-light.svg"><img alt="Kuni, app clínica, 13 commits" src="assets/project-kuni-dark.svg" width="49%"></picture></a>
 <a href="https://github.com/EnrMar17/Hackapony"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hackapony-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-hackapony-light.svg"><img alt="RutaSegura ITM, geolocalización, 9 commits" src="assets/project-hackapony-dark.svg" width="49%"></picture></a>
+<br>
+<a href="https://github.com/TonyMed12/gestor-cfdi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-gestor-cfdi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-gestor-cfdi-light.svg"><img alt="Gestor CFDI, clasificación y reglas, 45 commits" src="assets/project-gestor-cfdi-dark.svg" width="49%"></picture></a>
+
+</div>
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-courses-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/section-courses-light.svg"><img alt="Prácticas de curso" src="assets/section-courses-dark.svg" width="60%"></picture>
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**[Inteligencia Artificial](https://github.com/EnrMar17/IA)**
+
+Fundamentos de redes neuronales (perceptrón, MLP, CNN y RNN) y búsqueda con A*, con experimentos y exámenes prácticos. En los proyectos finales entrené dos CNN que corren en tiempo real, una para reconocer caras y otra para detectar catástrofes en video, afiné Stable Diffusion con LoRA en Google Colab y armé un juego de esquivar con pygame.
+
+</td>
+<td valign="top" width="50%">
+
+**[Tópicos Web y móvil](https://github.com/EnrMar17/TopicosWeb_movil)**
+
+Desarrollo de aplicaciones completas con Flutter para web y Android y servicios en Django y Flask. Hice un recomendador de talla de uniforme con tres modelos comparados y un asistente de chat con clasificador de intenciones. En el proyecto de equipo, una veterinaria, los servicios corren en contenedores Docker detrás de un gateway nginx con PostgreSQL, y los proyectos tienen pruebas automáticas con GitHub Actions.
+
+</td>
+</tr>
+</table>
 
 </div>
 
