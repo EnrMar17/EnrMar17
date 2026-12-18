@@ -24,7 +24,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/courses-panel-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/courses-panel-light.svg"><img alt="Inteligencia Artificial y Tópicos Web y móvil" src="assets/courses-panel-dark.svg" width="100%"></picture>
 
-<sub><a href="https://github.com/EnrMar17/IA">Ver repositorio de IA</a> · <a href="https://github.com/EnrMar17/TopicosWeb_movil">Ver repositorio de Tópicos</a></sub>
+<a href="https://github.com/EnrMar17/IA"><img alt="Repositorio de IA" src="https://img.shields.io/badge/REPOSITORIO%20IA-1c1530?style=for-the-badge&logo=github&logoColor=a78bfa"></a>
+<a href="https://github.com/EnrMar17/TopicosWeb_movil"><img alt="Repositorio de Tópicos" src="https://img.shields.io/badge/REPOSITORIO%20T%C3%93PICOS-1c1530?style=for-the-badge&logo=github&logoColor=a78bfa"></a>
 
 </div>
 
