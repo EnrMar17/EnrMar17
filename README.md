@@ -1,3 +1,5 @@
+<p align="right"><a href="https://github.com/EnrMar17"><img alt="English (current)" src="https://img.shields.io/badge/ENGLISH-a78bfa?style=for-the-badge&logo=googletranslate&logoColor=1c1530"></a> <a href="https://github.com/EnrMar17/EnrMar17/blob/main/README.es.md"><img alt="Español" src="https://img.shields.io/badge/ESPA%C3%91OL-1c1530?style=for-the-badge&logo=googletranslate&logoColor=a78bfa"></a></p>
+
 <div align="center">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"><img alt="Enrique Martínez, frontend and full stack" src="assets/banner-dark.svg" width="100%"></picture>
@@ -6,6 +8,8 @@
 <a href="https://www.linkedin.com/in/enrique-martinez-100895171"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-1c1530?style=for-the-badge&logo=linkedin&logoColor=a78bfa"></a>
 <a href="mailto:enrimar0217@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-1c1530?style=for-the-badge&logo=gmail&logoColor=d8b4fe"></a>
 <a href="https://enrmar.vercel.app/cv-enrique-martinez.pdf"><img alt="Resume (PDF)" src="https://img.shields.io/badge/CV-1c1530?style=for-the-badge&logo=googledocs&logoColor=c4b5fd"></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/holidays-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/holidays-light.svg"><img alt="Happy holidays and a great 2027" src="assets/holidays-dark.svg" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/section-projects-light.svg"><img alt="Featured projects" src="assets/section-projects-dark.svg" width="60%"></picture>
 

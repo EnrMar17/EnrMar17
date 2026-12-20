@@ -1,4 +1,4 @@
-"""Genera assets/activity-{light,dark}.svg con datos publicos de GitHub (sin token)."""
+"""Genera assets/activity-{light,dark}.svg (ingles) y assets/es/activity-{light,dark}.svg (espanol) con datos publicos de GitHub (sin token)."""
 import json, re, html, os, math, urllib.request
 from datetime import date
 
@@ -52,7 +52,10 @@ issues = api(f"/search/issues?q=author:{USER}+type:issue&per_page=1")["total_cou
 repos = api(f"/users/{USER}")["public_repos"]
 
 # --- meses (ultimos 12) ---
-MES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+MONTHS = {
+    "en": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    "es": ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep", "Oct", "Nov", "Dic"],
+}
 months = []
 y, m = today.year, today.month
 for _ in range(12):
@@ -83,7 +86,7 @@ for r in ["TonyMed12/Adopciones-CAAM", "TonyMed12/ProjeXus", "TonyMed12/gestor-c
 top = sorted(tot.items(), key=lambda x: -x[1])
 S = sum(tot.values())
 langs = [(k, 100 * v / S) for k, v in top[:5]]
-langs.append(("Other", 100 - sum(p for _, p in langs)))
+langs.append((None, 100 - sum(p for _, p in langs)))  # None = "Other" / "Otros"
 
 T = {
     "light": dict(bg="#f8f5ff", panel="#ffffff", fg="#241a3b", dim="#6b5f86", acc="#7c3aed", line="#ddd1f5",
@@ -97,21 +100,37 @@ F = 'font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-ser
 M = 'font-family="ui-monospace, Cascadia Code, Consolas, Menlo, monospace"'
 e = html.escape
 
+# Textos de la grafica: assets/activity-*.svg (ingles) y assets/es/activity-*.svg (espanol)
+TXT = {
+    "en": dict(title="GitHub activity", aria="GitHub activity: {n} contributions in the last year",
+               last12="LAST 12 MONTHS", contribs="{n} contributions",
+               sub="{a} active days · longest streak {l} days · current streak {c}",
+               repos="REPOSITORIES", monthly="MONTHLY ACTIVITY", langs="LANGUAGES", langs_lc="languages",
+               other="Other", calendar="CONTRIBUTION CALENDAR"),
+    "es": dict(title="Actividad en GitHub", aria="Actividad en GitHub: {n} contribuciones en el último año",
+               last12="ÚLTIMOS 12 MESES", contribs="{n} contribuciones",
+               sub="{a} días activos · racha más larga {l} días · racha actual {c}",
+               repos="REPOSITORIOS", monthly="ACTIVIDAD MENSUAL", langs="LENGUAJES", langs_lc="lenguajes",
+               other="Otros", calendar="CALENDARIO DE CONTRIBUCIONES"),
+}
 
-def render(c):
+
+def render(c, lang):
+    t = TXT[lang]
+    MES = MONTHS[lang]
     W, Hh = 1100, 660
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {Hh}" width="100%" role="img" '
-         f'aria-label="GitHub activity: {total} contributions in the last year"><title>GitHub activity</title>',
+         f'aria-label="{t["aria"].format(n=total)}"><title>{t["title"]}</title>',
          f'<rect x="1" y="1" width="{W-2}" height="{Hh-2}" rx="20" fill="{c["bg"]}" stroke="{c["line"]}" stroke-width="2"/>']
 
     def panel(x, y, w, h, label):
         o.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="14" fill="{c["panel"]}" stroke="{c["line"]}"/>')
         o.append(f'<text x="{x+22}" y="{y+30}" {M} font-size="12" font-weight="700" letter-spacing="1.6" fill="{c["acc"]}">{label}</text>')
 
-    o.append(f'<text x="40" y="48" {M} font-size="12" font-weight="700" letter-spacing="1.6" fill="{c["acc"]}">LAST 12 MONTHS</text>')
-    o.append(f'<text x="40" y="100" {F} font-size="48" font-weight="800" fill="{c["fg"]}">{total} contributions</text>')
-    o.append(f'<text x="40" y="128" {F} font-size="16" fill="{c["dim"]}">{active} active days · longest streak {longest} days · current streak {cur}</text>')
-    tiles = [(str(commits), "COMMITS"), (str(prs), "PULL REQUESTS"), (str(issues), "ISSUES"), (str(repos), "REPOSITORIES")]
+    o.append(f'<text x="40" y="48" {M} font-size="12" font-weight="700" letter-spacing="1.6" fill="{c["acc"]}">{t["last12"]}</text>')
+    o.append(f'<text x="40" y="100" {F} font-size="48" font-weight="800" fill="{c["fg"]}">{t["contribs"].format(n=total)}</text>')
+    o.append(f'<text x="40" y="128" {F} font-size="16" fill="{c["dim"]}">{t["sub"].format(a=active, l=longest, c=cur)}</text>')
+    tiles = [(str(commits), "COMMITS"), (str(prs), "PULL REQUESTS"), (str(issues), "ISSUES"), (str(repos), t["repos"])]
     tw = (W - 56 - 48) / 4
     for i, (v, l) in enumerate(tiles):
         x = 28 + i * (tw + 16)
@@ -119,7 +138,7 @@ def render(c):
         o.append(f'<text x="{x+22}" y="199" {F} font-size="36" font-weight="800" fill="{c["acc"]}">{v}</text>')
         o.append(f'<text x="{x+tw-20}" y="196" text-anchor="end" {M} font-size="11" letter-spacing="1.4" fill="{c["dim"]}">{l}</text>')
 
-    panel(28, 240, 650, 210, "MONTHLY ACTIVITY")
+    panel(28, 240, 650, 210, t["monthly"])
     mx = max(max(mt.values()), 1)
     for i, k in enumerate(months):
         v = mt[k]
@@ -130,7 +149,7 @@ def render(c):
         o.append(f'<text x="{x+16}" y="{392-bh:.1f}" text-anchor="middle" {M} font-size="12" fill="{c["dim"]}">{v}</text>')
         o.append(f'<text x="{x+16}" y="426" text-anchor="middle" {M} font-size="12" fill="{c["dim"]}">{MES[k[1]-1]}</text>')
 
-    panel(694, 240, 378, 210, "LANGUAGES")
+    panel(694, 240, 378, 210, t["langs"])
     cx, cy, r = 780, 357, 52
     circ = 2 * math.pi * r
     off = 0
@@ -141,13 +160,13 @@ def render(c):
                  f'stroke-dasharray="{max(ln-1.5, 0.1):.2f} {circ-ln+1.5:.2f}" stroke-dashoffset="{-off:.2f}" transform="rotate(-90 {cx} {cy})"/>')
         off += ln
     o.append(f'<text x="{cx}" y="{cy+6}" text-anchor="middle" {F} font-size="22" font-weight="800" fill="{c["fg"]}">{len(tot)}</text>')
-    o.append(f'<text x="{cx}" y="{cy+22}" text-anchor="middle" {F} font-size="11" fill="{c["dim"]}">languages</text>')
+    o.append(f'<text x="{cx}" y="{cy+22}" text-anchor="middle" {F} font-size="11" fill="{c["dim"]}">{t["langs_lc"]}</text>')
     for i, ((n, p), col) in enumerate(zip(langs, c["lc"])):
         y = 300 + i * 25
-        o.append(f'<circle cx="868" cy="{y-4}" r="5" fill="{col}"/><text x="882" y="{y}" {F} font-size="13" fill="{c["fg"]}">{e(n)}</text>'
+        o.append(f'<circle cx="868" cy="{y-4}" r="5" fill="{col}"/><text x="882" y="{y}" {F} font-size="13" fill="{c["fg"]}">{e(n or t["other"])}</text>'
                  f'<text x="1052" y="{y}" text-anchor="end" {M} font-size="12" fill="{c["dim"]}">{p:.0f}%</text>')
 
-    panel(28, 466, 1044, 176, "CONTRIBUTION CALENDAR")
+    panel(28, 466, 1044, 176, t["calendar"])
     first = days[0][0]
     step = 18.2
     for d, cnt, lvl in days:
@@ -160,7 +179,9 @@ def render(c):
     return "".join(o)
 
 
-for k, c in T.items():
-    with open(os.path.join(ROOT, "assets", f"activity-{k}.svg"), "w", encoding="utf-8") as f:
-        f.write(render(c))
+for lang, folder in (("en", "assets"), ("es", os.path.join("assets", "es"))):
+    os.makedirs(os.path.join(ROOT, folder), exist_ok=True)
+    for k, c in T.items():
+        with open(os.path.join(ROOT, folder, f"activity-{k}.svg"), "w", encoding="utf-8") as f:
+            f.write(render(c, lang))
 print(total, active, longest, cur, commits, prs, issues, repos, [(k, round(p, 1)) for k, p in langs])
