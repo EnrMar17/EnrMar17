@@ -29,13 +29,13 @@ THEMES = {
 
 TXT = {
     "en": dict(
-        aria="Enrique Martínez, frontend and full stack. Computer Systems Engineering, TecNM Morelia. "
+        aria="Enrique Martínez, full stack developer. Computer Systems Engineering, TecNM Morelia. "
              "Specialization in Software Development Technologies. Open to internship opportunities.",
-        role="Frontend &amp; full stack",
+        role="Full stack developer",
         school="Computer Systems Engineering · TecNM Morelia",
         spec="Specialization in Software Development Technologies",
         status="Open to internship opportunities",
-        code_role="frontend + full stack",
+        code_role="full stack",
         code_status="open to internships",
         h_aria="Happy holidays and a great 2027! Thanks for stopping by.",
         h_eyebrow="SEASON'S GREETINGS · 2026",
@@ -43,13 +43,13 @@ TXT = {
         h_sub="Thanks for stopping by. See you next year with new projects.",
     ),
     "es": dict(
-        aria="Enrique Martínez, frontend y full stack. Ingeniería en Sistemas Computacionales, TecNM Morelia. "
+        aria="Enrique Martínez, desarrollador full stack. Ingeniería en Sistemas Computacionales, TecNM Morelia. "
              "Especialidad en Tecnologías de Desarrollo de Software. Buscando residencia profesional.",
-        role="Frontend y full stack",
+        role="Desarrollador full stack",
         school="Ing. en Sistemas Computacionales · TecNM Morelia",
         spec="Especialidad en Tecnologías de Desarrollo de Software",
         status="Buscando residencia profesional",
-        code_role="frontend + full stack",
+        code_role="full stack",
         code_status="buscando residencia",
         h_aria="¡Felices fiestas y un gran 2027! Gracias por pasar por aquí.",
         h_eyebrow="FELICES FIESTAS · 2026",

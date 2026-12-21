@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/es/banner-light.svg"><img alt="Enrique Martínez, frontend y full stack" src="assets/es/banner-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/es/banner-light.svg"><img alt="Enrique Martínez, desarrollador full stack" src="assets/es/banner-dark.svg" width="100%"></picture>
 
 <a href="https://enrmar.vercel.app"><img alt="Portafolio" src="https://img.shields.io/badge/PORTAFOLIO-1c1530?style=for-the-badge&logo=vercel&logoColor=c4b5fd"></a>
 <a href="https://www.linkedin.com/in/enrique-martinez-100895171"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-1c1530?style=for-the-badge&logo=linkedin&logoColor=a78bfa"></a>
