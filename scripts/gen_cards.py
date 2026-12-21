@@ -29,10 +29,10 @@ THEMES = {
 
 TXT = {
     "en": dict(
-        aria="Enrique Martínez, full stack developer. Computer Systems Engineering, TecNM Morelia. "
+        aria="Enrique Martínez, full stack developer. Computer Systems Engineering student, TecNM Morelia. "
              "Specialization in Software Development Technologies. Open to internship opportunities.",
         role="Full stack developer",
-        school="Computer Systems Engineering · TecNM Morelia",
+        school="Computer Systems Engineering student · TecNM Morelia",
         spec="Specialization in Software Development Technologies",
         status="Open to internship opportunities",
         code_role="full stack",
@@ -43,10 +43,10 @@ TXT = {
         h_sub="Thanks for stopping by. See you next year with new projects.",
     ),
     "es": dict(
-        aria="Enrique Martínez, desarrollador full stack. Ingeniería en Sistemas Computacionales, TecNM Morelia. "
+        aria="Enrique Martínez, desarrollador full stack. Estudiante de Ingeniería en Sistemas Computacionales, TecNM Morelia. "
              "Especialidad en Tecnologías de Desarrollo de Software. Buscando residencia profesional.",
         role="Desarrollador full stack",
-        school="Ing. en Sistemas Computacionales · TecNM Morelia",
+        school="Estudiante de Ing. en Sistemas Computacionales · TecNM Morelia",
         spec="Especialidad en Tecnologías de Desarrollo de Software",
         status="Buscando residencia profesional",
         code_role="full stack",
@@ -101,7 +101,7 @@ def banner(c, t):
         f'<rect x="50" y="100" width="64" height="6" rx="3" fill="{c["acc"]}"/>',
         f'<rect x="120" y="100" width="14" height="6" rx="3" fill="{c["acc"]}" opacity=".45"/>',
         f'<text x="48" y="140" {F} font-size="26" font-weight="700" fill="{c["acc"]}">{t["role"]}</text>',
-        f'<text x="48" y="170" {F} font-size="18" fill="{c["fg"]}">{e(t["school"])}</text>',
+        f'<text x="48" y="170" {F} font-size="17" fill="{c["fg"]}">{e(t["school"])}</text>',
         f'<text x="48" y="195" {F} font-size="15" fill="{c["dim"]}">{e(t["spec"])}</text>',
     ]
     pill_w = 40 + len(t["status"]) * 7.6
